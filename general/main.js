@@ -1,6 +1,16 @@
 // Research and Teaching pages: sticky offsets, abstract/BibTeX toggles,
 // copy button, figure thumbnails.
 (function () {
+  // Local preview: browsers don't open folder/index.html for links like
+  // "../research/" when the site is opened from disk, so point them at the file.
+  // Online (GitHub Pages) nothing changes and the clean addresses are kept.
+  if (location.protocol === 'file:') {
+    document.querySelectorAll('a[href$="/"]').forEach(function (a) {
+      var h = a.getAttribute('href');
+      if (!/^[a-z]+:/i.test(h)) a.setAttribute('href', h + 'index.html');
+    });
+  }
+
   // Measure the header and section-heading heights for the sticky layout
   var root = document.documentElement;
   // Size the name in the header so that logo + name are exactly as wide as

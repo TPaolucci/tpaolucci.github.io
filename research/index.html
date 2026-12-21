@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Tommaso Paolucci</title>
+<meta name="description" content="Working papers and research by Tommaso Paolucci.">
+<link rel="stylesheet" href="../general/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../home/">
+      <img class="brand-logo" src="../general/images/lse-logo.png" alt="London School of Economics" onerror="this.remove()">
+      <span class="brand-name">Tommaso Paolucci</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../home/">Home</a>
+      <a href="./" aria-current="page">Research</a>
+      <a href="../teaching/">Teaching</a>
+      <a href="../home/CV_Paolucci.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+<!--
+  Paper entries. Each one has, in order: title; a byline
+  "with Name Surname, Month YYYY" (solo papers: just "Month YYYY");
+  buttons (Abstract, Paper, Slides, BibTeX).
+  Files for each paper live in research/papers/<PaperName>/
+  (Paper/, Slides/, Image/). The image shows as a small thumbnail; clicking
+  it opens the full figure with the "key-result" caption next to it.
+  If an image file is missing, the thumbnail is hidden.
+-->
+
+<section class="paper-group">
+<h2>Working papers</h2>
+
+<article class="entry">
+  <div class="entry-text">
+    <div class="entry-head">
+      <h3><a href="papers/DepVolResDem/Paper/DepVolResDem_Paolucci.pdf">Deposit Volatility and the Slope of Reserve Demand: Evidence from the Cross-Section of Banks</a></h3>
+      <p class="byline"><span class="date">June 2026</span></p>
+      <div class="actions">
+        <button type="button" aria-expanded="false" aria-controls="abs-reserves">Abstract</button>
+        <a href="papers/DepVolResDem/Paper/DepVolResDem_Paolucci.pdf">Paper</a>
+        <a href="papers/DepVolResDem/Slides/DepVolResDem_Slides.pdf">Slides</a>
+        <button type="button" aria-expanded="false" aria-controls="bib-reserves">BibTeX</button>
+      </div>
+    </div>
+    <div class="panel" id="abs-reserves" hidden><p>How far does the interbank rate move when reserves are drained, and which banks adjust most? Both questions hinge on the slope of the demand for reserves, which I estimate from the cross-section of bank reserve balances rather than from aggregate time series. Building on a model of liquidity management with heterogeneous banks, I show that a bank&rsquo;s demand elasticity increases with its deposit volatility, and that these elasticities aggregate into the slope of the aggregate demand curve. Using a granular identification strategy that exploits the concentration of reserve holdings, I find that the cross-sectional slope is steeper than existing time-series estimates imply, and that banks with more volatile deposits cut their reserve holdings the most as the spread rises. These findings help explain rate spikes and bank failures during recent quantitative tightening episodes.</p></div>
+    <div class="panel" id="bib-reserves" hidden>
+<pre>@unpublished{paolucci2026reserves,
+  author = {Paolucci, Tommaso},
+  title  = {Deposit Volatility and the Slope of Reserve Demand:
+            Evidence from the Cross-Section of Banks},
+  year   = {2026},
+  month  = jun,
+  note   = {Working paper}
+}</pre>
+      <button type="button" class="copy">Copy BibTeX</button>
+    </div>
+  </div>
+  <figure class="paper-figure">
+    <button type="button" class="thumb" aria-label="Enlarge figure: Estimated reserve demand curves by deposit volatility">
+      <img src="papers/DepVolResDem/Image/DepVolResDem_demand.png" alt="Estimated reserve demand curves by deposit volatility" loading="lazy" onerror="this.closest('figure').remove()">
+    </button>
+    <figcaption class="thumb-hint">Click to enlarge</figcaption>
+    <!-- Caption shown next to the enlarged figure: edit freely -->
+    <p class="key-result" hidden>Banks with more volatile deposits have flatter demand curves for reserves: for the same rise in the spread, they cut their reserve holdings more than four times as much as banks with stable deposits.</p>
+  </figure>
+</article>
+
+<article class="entry">
+  <div class="entry-text">
+    <div class="entry-head">
+      <h3>Towards a Demand System for Euro Area Government Bonds</h3>
+      <p class="byline">with <a href="https://scholar.google.com/citations?user=nu36l0kAAAAJ&amp;hl=it">Giuseppe Floccari</a> and <a href="https://gabrielezinna.github.io">Gabriele Zinna</a>, <span class="date">November 2026</span></p>
+    </div>
+  </div>
+  <!-- When ready: add research/papers/EABonds/Image/EABonds.png (and Paper/, Slides/ + buttons) -->
+  <figure class="paper-figure">
+    <button type="button" class="thumb" aria-label="Enlarge figure: Main result of the paper">
+      <img src="papers/EABonds/Image/EABonds.png" alt="Main result of the paper" loading="lazy" onerror="this.closest('figure').remove()">
+    </button>
+    <figcaption class="thumb-hint">Click to enlarge</figcaption>
+    <!-- Caption shown next to the enlarged figure: edit freely -->
+    <p class="key-result" hidden>TODO: one-sentence key result.</p>
+  </figure>
+</article>
+</section>
+
+<section class="paper-group">
+<h2>Pre-PhD research</h2>
+
+<article class="entry">
+  <div class="entry-text">
+    <div class="entry-head">
+      <h3><a href="papers/BankNetworks/Paper/BankNetworks.pdf">Networks in the Interbank Market and Financial Stability</a></h3>
+      <p class="byline"><span class="date">November 2023</span></p>
+      <div class="actions">
+        <button type="button" aria-expanded="false" aria-controls="abs-networks">Abstract</button>
+        <a href="papers/BankNetworks/Paper/BankNetworks.pdf">Paper</a>
+        <button type="button" aria-expanded="false" aria-controls="bib-networks">BibTeX</button>
+      </div>
+    </div>
+    <div class="panel" id="abs-networks" hidden><p>Building on the canonical Gertler and Kiyotaki framework, I develop a DSGE model with financial intermediaries that are categorized into two distinct sectors and are subject to random constraints on their non-financial investments. Intermediaries can engage in an interbank market, where loans are differentiated based on the sector of the issuing bank. I show that, under certain parameter conditions, an interbank network arises between borrowing banks that specialize in non-financial loans, and lending banks holding household deposits. I use this framework to investigate the role of financial intermediation in the propagation of aggregate economic shocks and the transmission of granular bank shocks. I uncover two general findings. First, interbank networks create strategic complementarity in loan pricing, which shields the value of bank assets during adverse economic scenarios. Second, a tighter interbank network helps to absorb unexpected borrowing needs, thereby reducing the transmission of bank shocks to the wider economy.</p></div>
+    <div class="panel" id="bib-networks" hidden>
+<pre>@mastersthesis{paolucci2023networks,
+  author = {Paolucci, Tommaso},
+  title  = {Networks in the Interbank Market and Financial Stability},
+  school = {Bocconi University},
+  type   = {MSc thesis},
+  year   = {2023},
+  month  = nov
+}</pre>
+      <button type="button" class="copy">Copy BibTeX</button>
+    </div>
+  </div>
+  <figure class="paper-figure">
+    <button type="button" class="thumb" aria-label="Enlarge figure: Impulse responses under strong and weak interbank ties">
+      <img src="papers/BankNetworks/Image/BankNetworks_eta.png" alt="Impulse responses under strong and weak interbank ties" loading="lazy" onerror="this.closest('figure').remove()">
+    </button>
+    <figcaption class="thumb-hint">Click to enlarge</figcaption>
+    <!-- Caption shown next to the enlarged figure: edit freely -->
+    <p class="key-result" hidden>A tighter interbank network absorbs unexpected borrowing needs, dampening the transmission of bank shocks to the wider economy.</p>
+  </figure>
+</article>
+</section>
+
+</div>
+</main>
+
+<script src="../general/main.js"></script>
+</body>
+</html>
